@@ -1,0 +1,6 @@
+com\training\student\repository\InMemoryStudentRepository.class
+com\training\student\repository\StudentRepository.class
+com\training\student\service\StudentService.class
+com\training\student\config\AppConfig.class
+com\training\student\Main.class
+com\training\student\model\Student.class
